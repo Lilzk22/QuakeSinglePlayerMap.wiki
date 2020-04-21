@@ -1,1 +1,1 @@
-Welcome
+The Decent is a terror-inducing single player map that take the player into the depths of hell. As you lower level by level, you'll be challenged to fight off the demons that seek to torment you for eternity. With very little light you'll have to be aware of the dangers that lurk in the shadows. If that wasn't enough, every few levels a boss fight will commence. Will you make it to the Ground level??
