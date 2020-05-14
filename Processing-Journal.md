@@ -18,3 +18,14 @@ I started to wire up the triggers to the enemies and surprisingly enough everyth
 ## 5/6/20
 [Entity Update](https://www.youtube.com/watch?v=EsG_rFJ0abI)
 
+## 5/12/20
+After reading the feedback I knew I had 3 major things to change the boss area, the enemy pathfinding, and the variety of things to shoot. It may not show in the video but there are numerous opportunities for the player to group kill enemies coming towards them. The boss fight was a big thing, originally I wanted the player to make it to the ground floor and fight a wave of enemies then teleport to the next phase of the map but it made no sense to fight this big battle over and over until you fought the boss. So I decided to make the level linear and have the player just complete the map once they whipped out all the enemies. Finally the enemies,I toyed with having enemies spawn behind the player while descending but some said it was too complicated to have to worry about a solider shooting from ahead and a demon attacking from behind.
+![Screenshot (38)](https://user-images.githubusercontent.com/43016251/81967786-145c6080-95e1-11ea-8e82-2aaa00d09dee.png)
+![Screenshot (39)](https://user-images.githubusercontent.com/43016251/81967793-158d8d80-95e1-11ea-9a93-44749b0faa9a.png)
+![Screenshot (40)](https://user-images.githubusercontent.com/43016251/81967795-16beba80-95e1-11ea-8450-a27820a2c98b.png)
+![Screenshot (41)](https://user-images.githubusercontent.com/43016251/81967807-19211480-95e1-11ea-9a76-3c2d0739accd.png)
+![Screenshot (42)](https://user-images.githubusercontent.com/43016251/81967819-1cb49b80-95e1-11ea-9a6d-c2180253224e.png)
+![Screenshot (43)](https://user-images.githubusercontent.com/43016251/81967823-1f16f580-95e1-11ea-9222-7f0a96cc2aef.png)
+
+## 5/14/20
+[Final Look to Textured Map](https://www.youtube.com/watch?v=PXjeoR03jgA)
